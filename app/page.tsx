@@ -5,7 +5,7 @@ import RecipeCard  from "./components/RecipeCard";
 import { recipes } from "./data/recipes";
 import Link from "next/link";
 
-<RecipeCard key={recipes.id} recipe={recipes} />
+
 
 
 export default function Home() {
